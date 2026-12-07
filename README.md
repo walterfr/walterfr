@@ -38,11 +38,11 @@ Python • Kotlin • Rust • TypeScript/JavaScript • Tauri • Android • H
 ## Links
 
 - 🔗 Todos os links: [walterfr.github.io/walterfr](https://walterfr.github.io/walterfr/)
+- 🎓 Currículo Lattes: [lattes.cnpq.br/0326539875036623](https://lattes.cnpq.br/0326539875036623)
+- 🆔 ORCID: [0000-0001-5420-7187](https://orcid.org/0000-0001-5420-7187)
 - 📸 Instagram: [@prof.walterfr](https://www.instagram.com/prof.walterfr/)
 - 📘 Facebook: [Professor Walter Rebouças](https://www.facebook.com/WalterFerreiraReboucas/)
 - ▶️ YouTube: [youtube.com/walterfr](https://www.youtube.com/walterfr)
 - 💼 LinkedIn: [linkedin.com/in/walterfr](https://www.linkedin.com/in/walterfr/)
 - 📰 RCEH: [walterfr.github.io/RCEH](https://walterfr.github.io/RCEH/) • [@revistaceh](https://www.instagram.com/revistaceh/)
-- 🎓 Currículo Lattes: [lattes.cnpq.br/0326539875036623](https://lattes.cnpq.br/0326539875036623)
-- 🆔 ORCID: [0000-0001-5420-7187](https://orcid.org/0000-0001-5420-7187)
 - ✉️ E-mail: [walterfr@gmail.com](mailto:walterfr@gmail.com)
