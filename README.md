@@ -42,7 +42,7 @@ Python • Kotlin • Rust • TypeScript/JavaScript • Tauri • Android • H
 - 🆔 ORCID: [0000-0001-5420-7187](https://orcid.org/0000-0001-5420-7187)
 - 📸 Instagram: [@prof.walterfr](https://www.instagram.com/prof.walterfr/)
 - 📘 Facebook: [Professor Walter Rebouças](https://www.facebook.com/WalterFerreiraReboucas/)
-- ▶️ YouTube: [youtube.com/walterfr](https://www.youtube.com/walterfr)
 - 💼 LinkedIn: [linkedin.com/in/walterfr](https://www.linkedin.com/in/walterfr/)
 - 📰 RCEH: [walterfr.github.io/RCEH](https://walterfr.github.io/RCEH/) • [@revistaceh](https://www.instagram.com/revistaceh/)
 - ✉️ E-mail: [walterfr@gmail.com](mailto:walterfr@gmail.com)
+- ▶️ YouTube: [youtube.com/walterfr](https://www.youtube.com/walterfr)
