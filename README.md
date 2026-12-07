@@ -4,17 +4,23 @@
 
 # Walter Rebouças
 
-**Historiador • Professor na SEDUC-CE • Mestrando no @ppghce**
+**Historiador • Professor efetivo na SEDUC-CE • Mestrando no PPGHCE/UECE**
 
-1º lugar do Ceará no 3º Prêmio Educador Transformador • Formação de professores • Defendo a escola pública
+1º lugar no Ceará e finalista nacional no 3º Prêmio Educador Transformador • Formação de professores • Defendo a escola pública
 
 </div>
 
 ## Sobre
 
-Trabalho na fronteira entre **História, educação e tecnologia**. Na sala de aula e na pesquisa, desenvolvo ferramentas abertas para resolver problemas reais de professores, pesquisadores e estudantes — do fichamento acadêmico à publicação científica de acesso aberto.
+Trabalho na fronteira entre **História, educação e tecnologia**. Sou licenciado em História (2016), especialista em Ciências Humanas e Sociais Aplicadas e o Mundo do Trabalho (UFPI), Gestão Escolar, Gestão Educacional, Tutoria em Educação a Distância (UFMS) e Direitos Humanos, e mestrando em **História, Culturas e Espacialidades** na Universidade Estadual do Ceará (UECE).
 
-Também mantenho a **[RCEH — Revista Cearense de Estudos Históricos](https://walterfr.github.io/RCEH/)**, periódico acadêmico de acesso aberto diamante dedicado à pesquisa histórica.
+Professor efetivo de História na Secretaria da Educação do Ceará (SEDUC-CE) e bolsista formador de Ciências Humanas no programa Ceará Educa Mais / Iniciativa Foco na Aprendizagem. Pesquiso **Ensino de História, Educação Patrimonial, História Oral, Espacialidades e TDICs**, com foco em Realidade Virtual, Realidade Aumentada e Inteligência Artificial aplicadas à educação básica e à formação docente.
+
+Na editoração científica, sou editor adjunto da revista *História e Culturas* e mantenho a **[RCEH — Revista Cearense de Estudos Históricos](https://walterfr.github.io/RCEH/)**, periódico acadêmico de acesso aberto diamante dedicado à pesquisa histórica.
+
+Produção registrada no Lattes: 3 artigos em periódicos, 1 livro (*Manual Prático: Criando Itens de Avaliação com Inteligência Artificial*, 2025), 3 capítulos de livros, 8 trabalhos em anais e 1 programa de computador (Jotdown Leitura Acadêmica).
+
+Aqui no GitHub, desenvolvo ferramentas abertas para resolver problemas reais de professores, pesquisadores e estudantes — do fichamento acadêmico à publicação científica.
 
 ## Projetos em destaque
 
@@ -31,8 +37,12 @@ Python • Kotlin • Rust • TypeScript/JavaScript • Tauri • Android • H
 
 ## Links
 
+- 🔗 Todos os links: [walterfr.github.io/walterfr](https://walterfr.github.io/walterfr/)
 - 📸 Instagram: [@prof.walterfr](https://www.instagram.com/prof.walterfr/)
 - 📘 Facebook: [Professor Walter Rebouças](https://www.facebook.com/WalterFerreiraReboucas/)
+- ▶️ YouTube: [youtube.com/walterfr](https://www.youtube.com/walterfr)
+- 💼 LinkedIn: [linkedin.com/in/walterfr](https://www.linkedin.com/in/walterfr/)
 - 📰 RCEH: [walterfr.github.io/RCEH](https://walterfr.github.io/RCEH/) • [@revistaceh](https://www.instagram.com/revistaceh/)
-- 🔗 Todos os links: [walterfr.github.io/walterfr](https://walterfr.github.io/walterfr/)
+- 🎓 Currículo Lattes: [lattes.cnpq.br/0326539875036623](https://lattes.cnpq.br/0326539875036623)
+- 🆔 ORCID: [0000-0001-5420-7187](https://orcid.org/0000-0001-5420-7187)
 - ✉️ E-mail: [walterfr@gmail.com](mailto:walterfr@gmail.com)
