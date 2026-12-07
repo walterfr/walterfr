@@ -34,5 +34,5 @@ Python • Kotlin • Rust • TypeScript/JavaScript • Tauri • Android • H
 - 📸 Instagram: [@prof.walterfr](https://www.instagram.com/prof.walterfr/)
 - 📘 Facebook: [Professor Walter Rebouças](https://www.facebook.com/WalterFerreiraReboucas/)
 - 📰 RCEH: [walterfr.github.io/RCEH](https://walterfr.github.io/RCEH/) • [@revistaceh](https://www.instagram.com/revistaceh/)
-- 🔗 Todos os links: [walterfr.github.io](https://walterfr.github.io/)
+- 🔗 Todos os links: [walterfr.github.io/walterfr](https://walterfr.github.io/walterfr/)
 - ✉️ E-mail: [walterfr@gmail.com](mailto:walterfr@gmail.com)
