@@ -14,7 +14,7 @@
 
 Trabalho na fronteira entre **História, educação e tecnologia**. Sou licenciado em História (2016), especialista em Ciências Humanas e Sociais Aplicadas e o Mundo do Trabalho (UFPI), Gestão Escolar, Gestão Educacional, Tutoria em Educação a Distância (UFMS) e Direitos Humanos, e mestrando em **História, Culturas e Espacialidades** na Universidade Estadual do Ceará (UECE).
 
-Professor efetivo de História na Secretaria da Educação do Ceará (SEDUC-CE) e bolsista formador de Ciências Humanas no programa Ceará Educa Mais / Iniciativa Foco na Aprendizagem. Pesquiso **Ensino de História, Educação Patrimonial, História Oral, Espacialidades e TDICs**, com foco em Realidade Virtual, Realidade Aumentada e Inteligência Artificial aplicadas à educação básica e à formação docente.
+Professor efetivo de História na Secretaria da Educação do Ceará (SEDUC-CE) e bolsista formador de Ciências Humanas no Foco na Aprendizagem. Pesquiso **Ensino de História, Educação Patrimonial, História Oral, Espacialidades e TDICs**, com foco em Realidade Virtual, Realidade Aumentada e Inteligência Artificial aplicadas à educação básica e à formação docente.
 
 Na editoração científica, sou editor adjunto da revista *História e Culturas* e mantenho a **[RCEH — Revista Cearense de Estudos Históricos](https://walterfr.github.io/RCEH/)**, periódico acadêmico de acesso aberto diamante dedicado à pesquisa histórica.
 
@@ -37,7 +37,7 @@ Python • Kotlin • Rust • TypeScript/JavaScript • Tauri • Android • H
 
 ## Links
 
-- 🔗 Todos os links: [walterfr.github.io/walterfr](https://walterfr.github.io/walterfr/)
+- 🔗 Todos os links: [walterfr.com.br/links](https://walterfr.com.br/links/)
 - 🎓 Currículo Lattes: [lattes.cnpq.br/0326539875036623](https://lattes.cnpq.br/0326539875036623)
 - 🆔 ORCID: [0000-0001-5420-7187](https://orcid.org/0000-0001-5420-7187)
 - 📸 Instagram: [@prof.walterfr](https://www.instagram.com/prof.walterfr/)
@@ -46,21 +46,3 @@ Python • Kotlin • Rust • TypeScript/JavaScript • Tauri • Android • H
 - 📰 RCEH: [walterfr.github.io/RCEH](https://walterfr.github.io/RCEH/) • [@revistaceh](https://www.instagram.com/revistaceh/)
 - ✉️ E-mail: [walterfr@gmail.com](mailto:walterfr@gmail.com)
 - ▶️ YouTube: [youtube.com/walterfr](https://www.youtube.com/walterfr)
-
-## Apoie o projeto
-
-Se este projeto te ajudou, considere apoiar o desenvolvimento — qualquer contribuição ajuda a manter e melhorar o projeto:
-
-- ❤️ [GitHub Sponsors](https://github.com/sponsors/walterfr)
-- ☕ [Ko-fi](https://ko-fi.com/walterfr)
-- ☕ [Buy Me a Coffee](https://buymeacoffee.com/walterfr)
-
-### Pix (Brasil)
-
-Escaneie o QR code no app do seu banco, ou use a chave **copia e cola** abaixo:
-
-<img src="https://raw.githubusercontent.com/walterfr/UltraStarKaraokeMaker/main/docs/pix-qr.png" alt="QR Code Pix" width="200" />
-
-```
-00020101021126400014br.gov.bcb.pix0118walterfr@gmail.com5204000053039865802BR5915WALTER REBOUCAS6009FORTALEZA62070503***63045603
-```
